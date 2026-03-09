@@ -1,0 +1,37 @@
+============================================================
+ HASIL KALIBRASI SIMULATOR LENSA KAMERA
+============================================================
+
+--- Wide 16mm ---
+  Focal length    : 16 mm
+  F-stop          : f/8.0
+  FOV horizontal  : 96.73
+  FOV vertical    : 73.74
+  Distorsi k1     : 0.35
+  Vignette        : 0.5
+  Chrom. Ab.      : 4.0
+  Camera Matrix   : fx=480, fy=480, cx=600, cy=400
+  Dist. Coeffs    : [0.35, 0.0, 0.0, 0.0, 0.0]
+
+--- Normal 50mm ---
+  Focal length    : 50 mm
+  F-stop          : f/5.6
+  FOV horizontal  : 39.6
+  FOV vertical    : 26.99
+  Distorsi k1     : 0.0
+  Vignette        : 0.15
+  Chrom. Ab.      : 0.5
+  Camera Matrix   : fx=1500, fy=1500, cx=600, cy=400
+  Dist. Coeffs    : [0.0, 0.0, 0.0, 0.0, 0.0]
+
+--- Tele 200mm ---
+  Focal length    : 200 mm
+  F-stop          : f/4.0
+  FOV horizontal  : 10.29
+  FOV vertical    : 6.87
+  Distorsi k1     : -0.15
+  Vignette        : 0.1
+  Chrom. Ab.      : 2.0
+  Camera Matrix   : fx=6000, fy=6000, cx=600, cy=400
+  Dist. Coeffs    : [-0.15, 0.0, 0.0, 0.0, 0.0]
+

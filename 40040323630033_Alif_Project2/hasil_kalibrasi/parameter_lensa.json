@@ -1,0 +1,71 @@
+{
+  "Wide 16mm": {
+    "focal_length_mm": 16,
+    "f_stop": 8.0,
+    "field_of_view_horizontal_deg": 96.73,
+    "field_of_view_vertical_deg": 73.74,
+    "distortion_k1": 0.35,
+    "distortion_k2": 0.0,
+    "vignette_strength": 0.5,
+    "chromatic_aberration": 4.0,
+    "camera_matrix": {
+      "fx": 480,
+      "fy": 480,
+      "cx": 600,
+      "cy": 400
+    },
+    "distortion_coefficients": [
+      0.35,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Normal 50mm": {
+    "focal_length_mm": 50,
+    "f_stop": 5.6,
+    "field_of_view_horizontal_deg": 39.6,
+    "field_of_view_vertical_deg": 26.99,
+    "distortion_k1": 0.0,
+    "distortion_k2": 0.0,
+    "vignette_strength": 0.15,
+    "chromatic_aberration": 0.5,
+    "camera_matrix": {
+      "fx": 1500,
+      "fy": 1500,
+      "cx": 600,
+      "cy": 400
+    },
+    "distortion_coefficients": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Tele 200mm": {
+    "focal_length_mm": 200,
+    "f_stop": 4.0,
+    "field_of_view_horizontal_deg": 10.29,
+    "field_of_view_vertical_deg": 6.87,
+    "distortion_k1": -0.15,
+    "distortion_k2": 0.0,
+    "vignette_strength": 0.1,
+    "chromatic_aberration": 2.0,
+    "camera_matrix": {
+      "fx": 6000,
+      "fy": 6000,
+      "cx": 600,
+      "cy": 400
+    },
+    "distortion_coefficients": [
+      -0.15,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
